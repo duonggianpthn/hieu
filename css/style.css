@@ -173,3 +173,12 @@ footer hr { border: 1px solid #314765; }
 .copyright {
     text-align: center;
 }
+
+@media (max-width: 768px) {
+    .product-list, .two-cols {
+        grid-template-columns: 1fr;
+    }
+    header, .header-box {
+        flex-direction: column;
+    }
+}
