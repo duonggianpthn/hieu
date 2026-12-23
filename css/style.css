@@ -136,3 +136,40 @@ th { background: #f0f3f5; }
     color: #666;
     padding: 6px;
 }
+
+/* đặt hàng */
+#checkout {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+input, .cart-bottom button {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin: 5px 0 14px;
+}
+footer {
+    background: #092345;
+    color: white;
+    padding: 20px;
+    font-size: 14px;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer hr { border: 1px solid #314765; }
+.copyright { text-align: center; }
+.copyright {
+    text-align: center;
+}
