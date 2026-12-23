@@ -19,3 +19,26 @@ h2 {
     font-size: 22px;
     color: #092345;
 }
+/* header */
+header, .header-box, .cart-bottom {
+    display: flex;     /* Giúp xếp phần tử con thành hàng ngang */
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+header {
+    padding: 12px 8%;
+}
+
+.header-box { width: 100%; }
+.logo { height: 40px; }
+
+nav a {
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+nav a:hover, .price, #cart-total {
+    color: #0757d8;
+}
