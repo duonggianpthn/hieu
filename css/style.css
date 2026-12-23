@@ -73,3 +73,66 @@ nav a:hover, .price, #cart-total {
 .btn-main:hover, button:hover {
     background: #053e99;
 }
+
+/* sản phẩm */
+#catalog, .two-cols {
+    padding: 30px 8%;
+}
+
+#catalog h2, footer {
+    text-align: center;
+}
+
+.product-list, .two-cols {
+    display: grid;
+    gap: 20px;
+}
+.product-list {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.card, .two-cols > div, #checkout {
+    background: white;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.card img, .card button { width: 100%; }
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.two-cols {
+    grid-template-columns: 5fr 3fr;
+    background: #edf4ff;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin-bottom: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+th, td {
+    padding: 12px 8px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+th { background: #f0f3f5; }
+
+.cart-bottom h3 { margin: 0; }
+
+.cart-bottom button {
+    background: white;
+    color: #666;
+    padding: 6px;
+}
