@@ -58,6 +58,28 @@
         </section>
         <section id="cart">
             <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
+             <div class="cart">
+                <h2>Giỏ hàng của bạn</h2>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Sản phẩm</th>
+                                <th>Đơn giá</th>
+                                <th>Số lượng</th>
+                                <th>Thành tiền</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="cart-body"></tbody>
+                    </table>
+                </div>
+
+                <div class="cart-bottom">
+                    <button>Xóa giỏ hàng</button>
+                    <h3>Tổng tiền: <strong id="cart-total"></strong></h3>
+                </div>
         </section>
         <section id="checkout">
             <!-- TODO: Form thông tin khách hàng -->
